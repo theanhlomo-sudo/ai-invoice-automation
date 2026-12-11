@@ -1,0 +1,21 @@
+# Google Apps Script clasp config (contains personal scriptId)
+.clasp.json
+.clasprc.json
+
+# Environment & credentials
+.env
+.env.*
+*.key
+*.pem
+
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Node / dependencies
+node_modules/
+npm-debug.log*
+
+# Local scratch & private guides
+.archify/
+PORTFOLIO_MEDIA_GUIDE.md
